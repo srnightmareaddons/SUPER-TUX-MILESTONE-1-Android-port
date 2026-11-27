@@ -1,4 +1,4 @@
-ATTENTION! This is not an official Super Tux 1Team product, but a fan-made project for fans.
+ATTENTION! This is not an official Super Tux Team product, but a fan-made project for fans.
 ------      ------
 
 ------IMAGES------
